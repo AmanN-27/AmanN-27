@@ -1,4 +1,4 @@
-Hi, I’m @AmanN-27
+Hi, I’m aman
 im lowk interested in programming 
-currently doing stuff in
+currently doing stuff in python
 
